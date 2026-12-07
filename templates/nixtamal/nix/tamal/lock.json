@@ -1,6 +1,6 @@
 {"v":"2.0.1"
 ,"i":{
-"nixpkgs":{"sn":"nixpkgs-src","kd":[1,{"ft":0,"ur":"https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133931.0239e8531fa8/nixexprs.tar.zst","ms":["https://mirrors.ustc.edu.cn/nix-channels/releases/nixpkgs-unstable%40nixpkgs-27.05pre1133931.0239e8531fa8/nixexprs.tar.zst","https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.zst"],"ex":"tar.zst"}],"ha":{"al":0,"vl":"sha256-uQzpsz0bX2OFFM/SyUbvl4N3J5nL1sd1f97MCLuWV3M="},"fv":"nixpkgs-27.05pre1133931.0239e8531fa8","ps":[]}
+"nixpkgs":{"sn":"nixpkgs-src","kd":[1,{"ft":0,"ur":"https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1135301.9166c1c574e3/nixexprs.tar.zst","ms":["https://mirrors.ustc.edu.cn/nix-channels/releases/nixpkgs-unstable%40nixpkgs-27.05pre1135301.9166c1c574e3/nixexprs.tar.zst","https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.zst"],"ex":"tar.zst"}],"ha":{"al":0,"vl":"sha256-wy405DRaPEGhNwaBtRLZQCSsyqvfelMXIAlUyd0pJ8w="},"fv":"nixpkgs-27.05pre1135301.9166c1c574e3","ps":[]}
 }
 ,"p":{}
 }
